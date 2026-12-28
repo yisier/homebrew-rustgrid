@@ -41,13 +41,13 @@ class Rustgrid < Formula
   end
 
   def caveats
-    on_macos do
-      <<~EOS
-        RustGrid.app is installed in Homebrew's prefix. Launch it with:
-          rustgrid
-        or open the app bundle directly:
-          open "#{opt_prefix}/RustGrid.app"
-      EOS
-    end
+    return unless OS.mac?
+
+    <<~EOS
+      RustGrid.app is installed in Homebrew's prefix. Launch it with:
+        rustgrid
+      or open the app bundle directly:
+        open "#{opt_prefix}/RustGrid.app"
+    EOS
   end
 end
