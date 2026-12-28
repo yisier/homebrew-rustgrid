@@ -1,6 +1,7 @@
 class Rustgrid < Formula
   desc "Navicat-style SQL, Redis and MongoDB GUI built in Rust"
   homepage "https://rustgrid.dev/"
+  version "0.1.31"
   license "Apache-2.0"
 
   on_macos do
