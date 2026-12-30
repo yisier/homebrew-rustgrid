@@ -1,30 +1,30 @@
 class Rustgrid < Formula
   desc "Navicat-style SQL, Redis and MongoDB GUI built in Rust"
   homepage "https://rustgrid.dev/"
-  version "0.1.32"
+  version "0.1.33"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yisier/rustgrid/releases/download/v0.1.32/RustGrid-0.1.32-macos-arm64.tar.gz"
-      sha256 "b522fd04e9c669595b2ff6ef43f9675e424f4d6799f677bea624cbf7d7e30935"
+      url "https://github.com/yisier/rustgrid/releases/download/v0.1.33/RustGrid-0.1.33-macos-arm64.tar.gz"
+      sha256 "445e4e55b4b50d6527179e90902d220be5c6ee550f0d0599c9b7daf6322470af"
     end
 
     on_intel do
-      url "https://github.com/yisier/rustgrid/releases/download/v0.1.32/RustGrid-0.1.32-macos-x64.tar.gz"
-      sha256 "c55034643c865d8dab9e5a0d00d00eea6eaaf394bf3bf6d22cfe277132c4686b"
+      url "https://github.com/yisier/rustgrid/releases/download/v0.1.33/RustGrid-0.1.33-macos-x64.tar.gz"
+      sha256 "ff403a9e00111e58aeece5ed36df0c3c64606d88da11ab816858aecf4fd9ae10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yisier/rustgrid/releases/download/v0.1.32/RustGrid-0.1.32-linux-arm64.tar.gz"
-      sha256 "6969ab3afa534f611bfdce83fbfb297ede9f739358cb04f4453d4e77870b3b83"
+      url "https://github.com/yisier/rustgrid/releases/download/v0.1.33/RustGrid-0.1.33-linux-arm64.tar.gz"
+      sha256 "43543fd4b17f175d016c96c2bca031968a6843df3fb79e0ad20d54aed3c70cce"
     end
 
     on_intel do
-      url "https://github.com/yisier/rustgrid/releases/download/v0.1.32/RustGrid-0.1.32-linux-x64.tar.gz"
-      sha256 "85e16701eec8010954988859fca74a2492ca0afbfa5d8ef040382eca5505b3b4"
+      url "https://github.com/yisier/rustgrid/releases/download/v0.1.33/RustGrid-0.1.33-linux-x64.tar.gz"
+      sha256 "c7982ad344344ffc02595f177ae62c0006ce4cff315071bc957a0ced1c1ec2e2"
     end
   end
 
